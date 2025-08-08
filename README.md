@@ -1,4 +1,6 @@
 # 🛍️ Live Shopping Super App
+- [ ] Live product preview
+- [ ] Multilingual & multi-currency
 - [ ] Clickable product cards
 
 ### Phase 3: Automation & Insights (Weeks 11–13)
@@ -45,3 +47,5 @@ MIT License – feel free to use, modify, and share.
 
 You!  
 This app was kickstarted by a visionary entrepreneur who saw the power of live commerce — and decided to build it.
+
+Let’s change how Africa (and the world) shops — one live stream at a time. 💪
